@@ -1,0 +1,578 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vardhman Sanskar Dham — Community &amp; Social Impact</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4fb603b26fe6b8d6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C87A19',
+        'light-primary': '#023462',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#244B7A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#8B5000',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDCBE',
+        'light-on-secondary-container': '#2C1600',
+        'light-tertiary': '#4A2E00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDD',
+        'light-on-tertiary-container': '#2A1800',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F8F9FA',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#F8F9FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F5',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E3E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DFE2EC',
+        'light-on-surface-variant': '#43474F',
+        'light-outline': '#737780',
+        'light-outline-variant': '#C3C6D0',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#A4C8FF',
+        'dark-primary': '#A4C8FF',
+        'dark-on-primary': '#00315E',
+        'dark-primary-container': '#244B7A',
+        'dark-on-primary-container': '#D4E3FF',
+        'dark-secondary': '#FFB870',
+        'dark-on-secondary': '#4A2800',
+        'dark-secondary-container': '#693C00',
+        'dark-on-secondary-container': '#FFDCBE',
+        'dark-tertiary': '#F4BD73',
+        'dark-on-tertiary': '#462B00',
+        'dark-tertiary-container': '#684200',
+        'dark-on-tertiary-container': '#FFEEDD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E3E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#111415',
+        'dark-surface-bright': '#373A3B',
+        'dark-surface-container-lowest': '#0C0F10',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#323536',
+        'dark-on-surface': '#E1E3E4',
+        'dark-surface-variant': '#43474F',
+        'dark-on-surface-variant': '#C3C6D0',
+        'dark-outline': '#8D919A',
+        'dark-outline-variant': '#43474F',
+        'dark-inverse-surface': '#E1E3E4',
+        'dark-inverse-on-surface': '#2E3132',
+        'dark-inverse-primary': '#3B6090',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Yrsa"', 'sans-serif'],
+        'headline': ['"Yrsa"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Yrsa:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-light-primary text-light-on-primary py-2 px-gutter-lg">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Active announcement" class="inline-block w-2 h-2 rounded-full bg-accent shrink-0"></span>
+          <p class="font-body text-body-sm text-light-on-primary">
+            <span class="font-label text-label-sm uppercase tracking-wider mr-gutter-xs">[Placeholder: Current Announcement]</span>
+            Chaturmasik Chovihar registration &amp; seasonal Kendra schedule — confirm dates with trust office.
+          </p>
+        </div>
+        <a href="tel:+918591169090" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-on-primary hover:underline shrink-0 tabular-nums">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+          <span data-design-text-token="label-md">Animal Helpline: +91 85911 69090</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant relative md:sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-gutter-lg min-h-20 py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="#" class="flex items-center gap-gutter-sm min-w-0">
+          <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">temple_hindu</span>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-headline-sm text-light-on-surface leading-tight">Vardhman Sanskar Dham</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant">Est. 09 Dec 2001 · Mumbai</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#programs" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">Programs</a>
+          <a href="#impact" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">Impact</a>
+          <a href="#stories" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">Announcements &amp; Stories</a>
+          <a href="#participate" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">Participate</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="#donate" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">volunteer_activism</span>
+            <span data-design-text-token="label-lg">Donate Now</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Centered Family-Story Hero with 3-Photo Mosaic -->
+      <section class="bg-light-surface-container-lowest border-b border-light-outline-variant py-section-lg px-gutter-lg">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-gutter-md">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+              <span data-design-text-token="label-md">Charitable Trust · Reg. No. E-19790</span>
+            </span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface text-balance">
+              Compassion, Culture &amp; Community Action Since 2001
+            </h1>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Inspired by P. Pu. P. Shree Chandrashekhar VijayJi M.S., Vardhman Sanskar Dham brings families and youth together for education, animal welfare, tribal upliftment, children&#39;s Chovihar, and Jain cultural heritage.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-sm">
+              <a href="#donate" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-3 rounded-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg">Donate to a Cause</span>
+              </a>
+              <a href="#programs" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-lowest text-light-primary border border-light-outline-variant px-gutter-lg py-3 rounded-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+                <span data-design-text-token="label-lg">Explore Our Programs</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- 3-Photo Editorial Mosaic -->
+          <div class="grid grid-cols-12 gap-gutter-md items-stretch">
+            <div class="col-span-6 rounded-md overflow-hidden border border-light-outline-variant aspect-[16/10]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAx_8NFR6KMbnDsQ68s1tPwO91g-I9hyYfJbZqzX_iVmfhr9nGWYTYQtSofkkroJIrF9v91ssAO7OpGk7GYK6BQUncHgB5y3Jr5q3sNCDzv2Rn9MzNUsUHm8pFxujdfrozo2QlU7G14wMoUC8qq-bGNESSJVJB-hzJQ2gxR-6O34yb5GXnqeJmGBka355jIR3ZQsUR3Zpaq6aoxLzNv6-9cf5Cd7SH56WtXFoaOg__lifk-zztLVR_9JN3-oQr6" alt="Community volunteers and families gathered at a Vardhman Sanskar Dham courtyard" class="w-full h-full object-cover" data-stitch-original-src="b6bb29e8c36431bc===../../images/hero_community_seva.jpg">
+            </div>
+            <div class="col-span-3 rounded-md overflow-hidden border border-light-outline-variant aspect-[4/5]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCe95XWteO6lw10SpaCFp8umgwF1tivWFXv5PVfZTiCFHhGHCaP062oQcev6y__Fwt5VNemD-eTUKsOML6ZukD5_Y1VEks4kxoWt3AVh0m0VYr--F3t1NIUtoVjzMv8c2CORq9pJswIQ6Qq_NoXzjoNAjPi0izAZBLYGviSuqbezZM3dxL1rphvGRPzXYPUm_pHhT8PYMVxpyrou3Pz_iyDQnukOyIGd3dD7H-Xqtgyf1bVMW5VznnHSweBcA" alt="Students learning together in a bright Tapovan Vidhyalay classroom" class="w-full h-full object-cover" data-stitch-original-src="c389f1e988b44a4b===../../images/program_education.jpg">
+            </div>
+            <div class="col-span-3 rounded-md overflow-hidden border border-light-outline-variant aspect-[4/5]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2w0SJIDJESsOmZtYJJoAKGT56uHnIbXL6xExwIwgMgh5ZSAnmf5VuTn6gV4KN6TjfLsEgPH-5a-_89ko_fZkJloF2wRy1-JQRIZXI-HpoRFiDJYMUrFjT9myf_zRu1sVtt9bp-XQs_22M7M5iCcylUCO7H9oxU4CjPlBtJqz7VQgTjbt94pcN0ANDTA3Qw07qzLpyWOTxwZfeQtY7CWwufHeVH64XYM90JORtr8z7KshBr3zVof0lIOw" alt="Families sharing a wholesome vegetarian Chovihar meal before sunset" class="w-full h-full object-cover" data-stitch-original-src="ae5e1a1a76d1354c===../../images/program_chovihar.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dated Impact Metrics Row -->
+      <section id="impact" class="py-section-sm px-gutter-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="flex items-end justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-headline-lg text-light-on-surface">Verified Impact &amp; Reach</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant">Published figures from Vardhman Sanskar Dham program records, paired with their reporting periods.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-4 gap-gutter-md items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary">20+ YEARS (2001–2024)</span>
+              <p class="font-display text-display-md text-light-primary tabular-nums">2.30 Lakh+</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Animals rescued and sheltered in Panjrapoles through Jivdaya initiatives.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary">ANNUAL TREATMENT</span>
+              <p class="font-display text-display-md text-light-primary tabular-nums">45,000+</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Injured birds &amp; animals treated yearly by 6 Mumbai Animal Ambulances.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary">2023 PARTICIPATION</span>
+              <p class="font-display text-display-md text-light-primary tabular-nums">12,000+</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Children joined the Chaturmasik Chovihar Scheme for sunset dining.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs h-full">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary">ONGOING · GUJARAT</span>
+              <p class="font-display text-display-md text-light-primary tabular-nums">1,400+</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Adivasi students supported across 8 hostels in Chhota Udaipur &amp; Narmada.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Grouped Program Directory -->
+      <section id="programs" class="py-section-lg px-gutter-lg bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl">
+            <h2 class="font-headline text-display-md text-light-on-surface mb-gutter-xs">Our Five Core Pillars</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Explore our active programs grouped by community focus—designed for families, youth, and supporters.
+            </p>
+          </div>
+
+          <!-- Group 1: Compassion & Social Upliftment -->
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+              <h3 class="font-headline text-headline-md text-light-on-surface">Compassion &amp; Social Upliftment</h3>
+              <span class="font-label text-label-md text-light-on-surface-variant">2 Core Areas</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-lg items-stretch">
+              <a href="#tribal-upliftment" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col transition-colors duration-state-change ease-state-change hover:border-light-primary h-full">
+                <div class="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxW4E72_EXGZy2DBiqVFBT_3qIRpJxBedzRRdcrr9s9V47yrpNhe3NrGX8JejnxqbfnCIkgux4l4JU7JT5wkfLRiXq1HOQamCWyRcYa94599JFA-ygFjLJVz8vj4rKCCr61j9cBq8r-3zL-RMXwC6m_LghLOPB7P9qK80VAZ3mgG9wVND4UYBZ8Yh-qgweoQh-0ZWI77XDx8_XcbM5k6r7k2TJfiG6KIctkuxoaW6SwtAbfXYwYalqlCCGjLcIWYNriU63" alt="Adivasi students holding school kits outside a Gujarat hostel" class="w-full h-full object-cover" data-stitch-original-src="b9876256f8e2e737===../../images/program_tribal_upliftment.jpg">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider text-light-secondary">Tribal Upliftment · Featured Detail</span>
+                    <h4 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface group-hover:text-light-primary transition-colors">Adivasi Student &amp; Hostel Support</h4>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                      Providing annual food grains, school kits, tuition fees, garments, and hostel renovations for 1,400+ students in Chhota Udaipur &amp; Narmada.
+                    </p>
+                  </div>
+                  <div class="pt-gutter-sm flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                    <span data-design-text-token="label-lg">View Activity Details</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#animal-welfare" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col transition-colors duration-state-change ease-state-change hover:border-light-primary h-full">
+                <div class="aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBeHEz2bcXIkkj2Efw5YtwjuCTsh2xqB4qHr5Gk0mUOObrKdAv5fpZcmRz8F67ySocO1euszUPpat0bMcrRQdIYu6zNdxMhO8E4SKt6e4XkU9FtAOVLGV2-u006xYSGwayNdRoC-iDpQgUl8aez_6whFGAg6fmaaFZiZdrCusTDVg-Mxl0A9foEXvMITWSUmxAb1_pq7x2gqjB9A7hHVFchFelPphZRuQivzswbJMPiJ0Zz_u31hg-I-TrXuM37qNt1" alt="Caregiver tending to rescued cows and birds at an animal sanctuary" class="w-full h-full object-cover" data-stitch-original-src="52f2426c7eaa42a4===../../images/program_animal_welfare.jpg">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider text-light-secondary">Jivdaya &amp; Animal Welfare</span>
+                    <h4 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface group-hover:text-light-primary transition-colors">Animal Rescue &amp; 6 Mumbai Ambulances</h4>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                      Operating Karuna Bhuvan at Ghatkopar for overnight bird care, 6 mobile ambulances across Mumbai, and Panjrapole shelter partnerships.
+                    </p>
+                  </div>
+                  <div class="pt-gutter-sm flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                    <span data-design-text-token="label-lg">Call Helpline: +91 85911 69090</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Group 2: Youth, Education & Jain Culture -->
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+              <h3 class="font-headline text-headline-md text-light-on-surface">Youth, Education &amp; Cultural Roots</h3>
+              <span class="font-label text-label-md text-light-on-surface-variant">3 Core Areas</span>
+            </div>
+
+            <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+              <a href="#education" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col transition-colors duration-state-change ease-state-change hover:border-light-primary h-full">
+                <div class="aspect-[16/10] w-full overflow-hidden bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCe95XWteO6lw10SpaCFp8umgwF1tivWFXv5PVfZTiCFHhGHCaP062oQcev6y__Fwt5VNemD-eTUKsOML6ZukD5_Y1VEks4kxoWt3AVh0m0VYr--F3t1NIUtoVjzMv8c2CORq9pJswIQ6Qq_NoXzjoNAjPi0izAZBLYGviSuqbezZM3dxL1rphvGRPzXYPUm_pHhT8PYMVxpyrou3Pz_iyDQnukOyIGd3dD7H-Xqtgyf1bVMW5VznnHSweBcA" alt="Students in classroom at Tapovan Vidhyalay" class="w-full h-full object-cover" data-stitch-original-src="c389f1e988b44a4b===../../images/program_education.jpg">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider text-light-secondary">Education</span>
+                    <h4 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">Tapovan Vidhyalay &amp; Gyan Deepak</h4>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                      6 CBSE branches serving 4,000+ students with moral values, alongside twice-yearly Jain Tatvagyan exams.
+                    </p>
+                  </div>
+                  <div class="pt-gutter-sm flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                    <span data-design-text-token="label-lg">Explore Schools</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#chovihar" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col transition-colors duration-state-change ease-state-change hover:border-light-primary h-full">
+                <div class="aspect-[16/10] w-full overflow-hidden bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2w0SJIDJESsOmZtYJJoAKGT56uHnIbXL6xExwIwgMgh5ZSAnmf5VuTn6gV4KN6TjfLsEgPH-5a-_89ko_fZkJloF2wRy1-JQRIZXI-HpoRFiDJYMUrFjT9myf_zRu1sVtt9bp-XQs_22M7M5iCcylUCO7H9oxU4CjPlBtJqz7VQgTjbt94pcN0ANDTA3Qw07qzLpyWOTxwZfeQtY7CWwufHeVH64XYM90JORtr8z7KshBr3zVof0lIOw" alt="Children and families eating dinner before sunset" class="w-full h-full object-cover" data-stitch-original-src="ae5e1a1a76d1354c===../../images/program_chovihar.jpg">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider text-light-secondary">Children&#39;s Chovihar</span>
+                    <h4 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">Chaturmasik Chovihar Scheme</h4>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                      App-guided sunset dining habit for kids during Chaturmas, plus 3 daily Chovihar Houses in Mumbai.
+                    </p>
+                  </div>
+                  <div class="pt-gutter-sm flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                    <span data-design-text-token="label-lg">Join Chovihar</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#jain-culture" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col transition-colors duration-state-change ease-state-change hover:border-light-primary h-full">
+                <div class="aspect-[16/10] w-full overflow-hidden bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbdR4Tp_2szMBtBM3cA_8NarLIRdxXYhjUzxrgvwoBwzdfNNPrwJpvZKqt_psTJDV5e4vu7H7zkt3QEbo7Y2fjnndFjUM4GKVgLYO-AcCDFIlD8pQhOa_oB9R9nvAYVIGSY5PaqFjhSv7H7cSHCvEL-GRS0stnBC-XgqzqucqKZh9138jTbaWtKDz8S48AvBgyM6zmsKgcOaONrjiw-9UC4kuxFRefnBOqaNmhKfWzL2LSUAZsBOhCNLnbm0LydA" alt="Bal Sanskaran cultural gathering in courtyard" class="w-full h-full object-cover" data-stitch-original-src="8710c12b4c0d0396===../../images/program_jain_culture.jpg">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider text-light-secondary">Jain Cultural Activities</span>
+                    <h4 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">Bal Sanskaran &amp; Paryushan</h4>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                      Sunday temple programs for 800+ children, 30+ global Paryushan teams, and 2 Vaiyavach Dham centres.
+                    </p>
+                  </div>
+                  <div class="pt-gutter-sm flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                    <span data-design-text-token="label-lg">View Cultural Events</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Current Announcements & Stories -->
+      <section id="stories" class="py-section-lg px-gutter-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+
+          <!-- Left: Current Announcements -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-lg text-light-on-surface">Current Announcements</h2>
+              <span class="font-mono text-mono-md text-light-on-surface-variant">UPDATED DEC 2026</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container">Placeholder · Date Pending</span>
+                  <span class="font-mono text-mono-md text-light-on-surface-variant">CHOVIHAR</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface">[Placeholder: Upcoming Chaturmasik Chovihar Registration Window]</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  [Placeholder: Insert verified 2026 registration dates and VS Dham mobile app link once confirmed by the Chovihar committee (+91 87799 10406).]
+                </p>
+              </article>
+
+              <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container">Placeholder · Date Pending</span>
+                  <span class="font-mono text-mono-md text-light-on-surface-variant">GYAN DEEPAK</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface">[Placeholder: Next Gyan Deepak Yojna Exam Schedule]</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  [Placeholder: Insert verified exam date and Mumbai/Surat/Ahmedabad centre list before publishing.]
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right: Community Stories (Clearly Labeled Placeholders) -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-lg text-light-on-surface">Community Stories</h2>
+              <span class="font-label text-label-md text-light-on-surface-variant">Placeholder Slots · No Fabricated Quotes</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+                <div class="flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary">[PLACEHOLDER: FAMILY STORY]</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Chovihar &amp; Bal Sanskaran Family Reflection</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                    [Placeholder: Add a verified quote from a participating parent or child, including their Mumbai Kendra name and year of participation.]
+                  </p>
+                </div>
+                <p class="font-label text-label-sm text-light-on-surface-variant border-t border-light-outline-variant pt-gutter-sm">
+                  Attribution: [Parent Name, Kendra — Pending Verification]
+                </p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+                <div class="flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary">[PLACEHOLDER: VOLUNTEER STORY]</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">On Duty with the Animal Ambulance</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                    [Placeholder: Add a verified field note from a Karuna Bhuvan veterinarian or ambulance volunteer in Ghatkopar.]
+                  </p>
+                </div>
+                <p class="font-label text-label-sm text-light-on-surface-variant border-t border-light-outline-variant pt-gutter-sm">
+                  Attribution: [Volunteer Name, Karuna Bhuvan — Pending Verification]
+                </p>
+              </article>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Ways to Participate & Donation Access -->
+      <section id="participate" class="py-section-lg px-gutter-lg bg-light-surface-container-low border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl">
+            <h2 class="font-headline text-display-md text-light-on-surface mb-gutter-xs">Ways to Participate</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant">
+              Whether you are a student, a young family, or a long-time supporter, there is a direct way to join.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-[28px] text-light-primary" aria-hidden="true">volunteer_activism</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Donate &amp; Sponsor</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Support tribal student kits, animal ambulances, or Mahaveer Khichadi Ghar meals. Registered trust with 12A certification.
+                </p>
+              </div>
+              <footer id="donate" class="pt-gutter-sm border-t border-light-outline-variant">
+                <a href="#contact" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">[Placeholder: Online Donation Portal]</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-[28px] text-light-primary" aria-hidden="true">family_restroom</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Join Family &amp; Youth Programs</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Register children for Chaturmasik Chovihar via the VS Dham app or attend Sunday Bal Sanskaran at your nearest Kendra.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                <a href="tel:+918779910406" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline tabular-nums">
+                  <span data-design-text-token="label-lg">Chovihar Desk: +91 87799 10406</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="material-symbols-outlined text-[28px] text-light-primary" aria-hidden="true">groups</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Volunteer at a Kendra</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Help distribute weekly meals across 12+ Mumbai Kendras or assist with emergency animal rescue coordination.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                <a href="tel:+919323199325" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline tabular-nums">
+                  <span data-design-text-token="label-lg">Contact Ajaybhai: +91 93231 99325</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer & Contact Details -->
+    <footer id="contact" class="bg-light-inverse-surface text-light-inverse-on-surface py-section-sm px-gutter-lg">
+      <div class="max-w-7xl mx-auto grid grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-outline">
+        <div class="col-span-5 flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-inverse-on-surface">Vardhman Sanskar Dham</h2>
+          <p class="font-body text-body-md text-light-inverse-on-surface opacity-90 max-w-prose">
+            Charitable Trust (Reg. No. E-19790 · Est. 09/12/2001). Head Office: Bhavani Krupa Building, 1st Floor, J.S.S. Road, Opp. Girgaon Church, Opera House, Mumbai 400004.
+          </p>
+        </div>
+
+        <div class="col-span-4 flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-md text-light-inverse-on-surface mb-gutter-xs">Direct Helplines &amp; Email</h3>
+          <p class="font-body text-body-sm tabular-nums">Animal Ambulance: +91 85911 69090 / +91 86552 52573</p>
+          <p class="font-body text-body-sm tabular-nums">Chaturmasik Chovihar: +91 87799 10406</p>
+          <p class="font-body text-body-sm tabular-nums">General Inquiries: +91 93231 99325 (Ajaybhai)</p>
+          <p class="font-body text-body-sm">Email: vsdham@gmail.com</p>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-md text-light-inverse-on-surface mb-gutter-xs">Mumbai Kendras</h3>
+          <p class="font-body text-body-sm opacity-90">
+            Opera House, Princes Street, Ghatkopar, Malad, Kandivali, Bhayander, Mira Road, Virar, Dombivali, Mulund &amp; Bhiwandi.
+          </p>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto pt-gutter-lg flex items-center justify-between text-body-sm opacity-80">
+        <span>Vardhman Sanskar Dham · Mumbai, India</span>
+        <span>12A Certified Charitable Trust</span>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
